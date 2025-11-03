@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Editeasa Mobile Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">E</div>
+        <div class="title">Editeasa Mobile Pro</div>
+      </div>
+      <div id="srvStatus" class="status">Server: --</div>
+    </header>
+
+    <main class="main">
+      <section class="player-card">
+        <video id="video" playsinline controls crossorigin="anonymous"></video>
+        <div class="transport">
+          <button id="playBtn" class="btn primary">Play</button>
+          <button id="pauseBtn" class="btn">Pause</button>
+          <button id="stopBtn" class="btn">Stop</button>
+          <div id="timeInfo" class="time">0:00 / 0:00</div>
+        </div>
+      </section>
+
+      <section class="controls-card">
+        <label class="file-btn">
+          <input id="fileInput" type="file" accept="video/*" />
+          <span>Choose Video</span>
+        </label>
+        <div class="row">
+          <button id="uploadBtn" class="btn primary wide">Upload</button>
+          <button id="thumbBtn" class="btn wide">Generate Thumbs</button>
+        </div>
+        <div class="row">
+          <input id="thumbCount" type="number" value="12" min="4" max="60" class="num" />
+          <input id="splitTime" type="text" placeholder="Add split time (s)" class="num" />
+          <button id="addSplitBtn" class="btn">Add Split</button>
+        </div>
+
+        <div class="mini-head">Thumbnails</div>
+        <div id="thumbs" class="thumbs"></div>
+
+        <div class="mini-head">Segments</div>
+        <ul id="segmentsList" class="segments"></ul>
+
+        <div class="mini-head">Split Markers</div>
+        <ol id="splitList" class="splits"></ol>
+
+      </section>
+    </main>
+
+    <footer class="footer">Editeasa Mobile Pro — backend powered</footer>
+  </div>
+
+  <script>
+  const BASE_URL = "https://editeasa-video-editor-app10.onrender.com";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
